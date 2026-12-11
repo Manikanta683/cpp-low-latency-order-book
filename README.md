@@ -53,13 +53,13 @@ Measured on this machine (4-core x86_64 VM, `g++` 13.3, `-O2`, no
 cancels, 15% market orders, prices clustered near the mid, 732,882 trades
 executed. Each operation timed individually with `steady_clock`.
 
-| operation    | p50 | p99 | mean (range over 3 runs) |
+| operation    | p50 | p99 | mean (range over runs) |
 |--------------|-----|-----|--------------------------|
-| limit add    | ~250–261 ns | ~4.2–4.6 µs | ~466–711 ns |
-| cancel       | ~200–260 ns | ~1.1–1.3 µs | ~338–429 ns |
+| limit add    | ~240–261 ns | ~4.2–4.6 µs | ~408–711 ns |
+| cancel       | ~181–260 ns | ~1.0–1.3 µs | ~274–429 ns |
 | market order | ~230–241 ns | ~4.7–4.8 µs | ~637–969 ns |
 
-Throughput: **~1.1–1.6M ops/sec** (~640–880 ns/op amortised).
+Throughput: **~1.1–1.9M ops/sec** (~536–883 ns/op amortised).
 
 Notes, stated plainly:
 
